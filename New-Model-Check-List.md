@@ -6,6 +6,6 @@ Please follow the following check-list for committing new models to AutoMPC.
 
 3. **Add Unit Tests** Update `test/test_models.py` to add a unit test for your model, following the examples in the file.  The unit tests can cover one or more hyperparameter configs.  Ensure that the choice of configs in the unit test covers all major code paths in the model.  Once the unit test is added, generate the pre-computed model vectors, by adding your model to the list in the `if __name__ == "__main__"` block, and then running `python test_models.py precompute <model_name>`.  This will generate precomputed model vectors in the `precomputed/` directory.  These should be checked into version control.
 
-4. **Run Benchmarks** TODO
+4. **Run Benchmarks** Run the modelling benchmark for benchmark and add to the results to the `Modelling Benchmark` wiki page.
 
 5. **Submit a Pull Request!**
